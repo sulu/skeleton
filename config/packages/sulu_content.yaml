@@ -1,13 +1,9 @@
 sulu_content:
+    # See: https://docs.sulu.io/3.x/bundles/content/request-workflow.html
     request_workflows:
-        # The workflow "default" covers the listed resources for every template without its own workflow tag.
-        # Without a workflow a user with the permission "live" publishes directly.
         default:
             resources: ['pages', 'articles']
-            # Self review is not possible, so a second user with the permission "review" decides.
             required_user_approvals: 1
-            # A pre validator is a hard gate in the request itself: nothing is saved and no request is
-            # created while it fails. The author sees what is missing before a reviewer is asked.
             pre_validators:
                 seo_required:
                     fields: ['title', 'description']
