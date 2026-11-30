@@ -9,6 +9,8 @@
     <controller>Sulu\Content\UserInterface\Controller\Website\ContentController::indexAction</controller>
     <cacheLifetime>604800</cacheLifetime>
 
+    <tag name="sulu_content.request_workflow" workflow="review"/>
+
     <meta>
         <title lang="en">Default</title>
         <title lang="de">Standard</title>
