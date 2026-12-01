@@ -1,0 +1,9 @@
+sulu_content:
+    # See: https://docs.sulu.io/3.x/bundles/content/request-workflow.html
+    request_workflows:
+        default:
+            resources: ['pages', 'articles']
+            required_user_approvals: 1
+            pre_validators:
+                seo_required:
+                    fields: ['title', 'description']
