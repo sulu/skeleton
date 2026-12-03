@@ -41,7 +41,6 @@
         "core-js": "^3.18.0",
         "css-loader": "^6.10.0",
         "css-minimizer-webpack-plugin": "^8.0.0",
-        "glob": "^10.3.10",
         "mini-css-extract-plugin": "^2.7.1",
         "postcss": "^8.4.14",
         "postcss-calc": "^10.1.1",
