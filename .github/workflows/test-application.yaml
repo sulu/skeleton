@@ -90,7 +90,7 @@ jobs:
                           DATABASE_URL: "mysql://root:@127.0.0.1:3306/sulu_test?serverVersion=8.4.7"
 
                     - php-version: '8.6'
-                      node-version: '24'
+                      node-version: '26'
                       npm-version: '11'
                       mysql-version: '8.4'
                       create-project: true
