@@ -9,7 +9,7 @@
         }
     },
     "doctrine/deprecations": {
-        "version": "1.1",
+        "version": "1.2",
         "recipe": {
             "repo": "github.com/symfony/recipes",
             "branch": "main",
@@ -18,7 +18,7 @@
         }
     },
     "doctrine/doctrine-bundle": {
-        "version": "2.18",
+        "version": "2.19",
         "recipe": {
             "repo": "github.com/symfony/recipes",
             "branch": "main",
@@ -44,7 +44,7 @@
         ]
     },
     "doctrine/phpcr-bundle": {
-        "version": "3.0",
+        "version": "3.1",
         "recipe": {
             "repo": "github.com/symfony/recipes-contrib",
             "branch": "main",
@@ -56,7 +56,7 @@
         ]
     },
     "friendsofsymfony/http-cache-bundle": {
-        "version": "3.3.0"
+        "version": "3.4.1"
     },
     "friendsofsymfony/jsrouting-bundle": {
         "version": "3.6",
@@ -98,13 +98,13 @@
         ]
     },
     "massive/build-bundle": {
-        "version": "0.6.0"
+        "version": "1.0.0"
     },
     "massive/search-bundle": {
         "version": "2.10.0"
     },
     "php-cs-fixer/shim": {
-        "version": "3.94",
+        "version": "3.95",
         "recipe": {
             "repo": "github.com/symfony/recipes",
             "branch": "main",
@@ -116,7 +116,7 @@
         ]
     },
     "php-http/discovery": {
-        "version": "1.20",
+        "version": "1.21",
         "recipe": {
             "repo": "github.com/symfony/recipes",
             "branch": "main",
@@ -131,7 +131,7 @@
         "version": "1.6.0"
     },
     "phpstan/phpstan": {
-        "version": "2.1",
+        "version": "2.3",
         "recipe": {
             "repo": "github.com/symfony/recipes-contrib",
             "branch": "main",
@@ -152,13 +152,13 @@
         },
         "files": [
             ".env.test",
-            "bin/phpunit",
             "phpunit.dist.xml",
-            "tests/bootstrap.php"
+            "tests/bootstrap.php",
+            "bin/phpunit"
         ]
     },
     "scheb/2fa-bundle": {
-        "version": "7.13",
+        "version": "7.16",
         "recipe": {
             "repo": "github.com/symfony/recipes",
             "branch": "main",
@@ -183,7 +183,7 @@
         ]
     },
     "symfony-cmf/routing-bundle": {
-        "version": "3.1.2"
+        "version": "3.2.0"
     },
     "symfony/console": {
         "version": "7.4",
@@ -210,7 +210,7 @@
         ]
     },
     "symfony/flex": {
-        "version": "2.10",
+        "version": "2.12",
         "recipe": {
             "repo": "github.com/symfony/recipes",
             "branch": "main",
@@ -243,7 +243,6 @@
             "ref": "5ea2ed9cd29ca8fc2cb9bca9cb7b7e0a8d2be1dc"
         },
         "files": [
-            ".editorconfig",
             "config/packages/cache.yaml",
             "config/packages/framework.yaml",
             "config/preload.php",
@@ -251,7 +250,8 @@
             "config/services.yaml",
             "public/index.php",
             "src/Controller/.gitignore",
-            "src/Kernel.php"
+            "src/Kernel.php",
+            ".editorconfig"
         ]
     },
     "symfony/lock": {
