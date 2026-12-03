@@ -2708,6 +2708,16 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *         },
  *     },
  * }
+ * @psalm-type SuluWebspaceConfig = array{
+ *     objects?: array{
+ *         webspace_settings?: array{
+ *             model?: scalar|Param|null, // Default: "Sulu\\Webspace\\Domain\\Model\\WebspaceSettings"
+ *         },
+ *         webspace_settings_content?: array{
+ *             model?: scalar|Param|null, // Default: "Sulu\\Webspace\\Domain\\Model\\WebspaceSettingsDimensionContent"
+ *         },
+ *     },
+ * }
  * @psalm-type SuluSearchConfig = array{
  *     admin?: array{
  *         resources?: list<array{ // Default: []
@@ -2805,6 +2815,7 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *     sulu_article?: SuluArticleConfig,
  *     sulu_snippet?: SuluSnippetConfig,
  *     sulu_page?: SuluPageConfig,
+ *     sulu_webspace?: SuluWebspaceConfig,
  *     sulu_search?: SuluSearchConfig,
  *     sulu_custom_url?: SuluCustomUrlConfig,
  *     cmsig_seal?: CmsigSealConfig,
@@ -2850,6 +2861,7 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *         sulu_article?: SuluArticleConfig,
  *         sulu_snippet?: SuluSnippetConfig,
  *         sulu_page?: SuluPageConfig,
+ *         sulu_webspace?: SuluWebspaceConfig,
  *         sulu_search?: SuluSearchConfig,
  *         sulu_custom_url?: SuluCustomUrlConfig,
  *         cmsig_seal?: CmsigSealConfig,
@@ -2893,6 +2905,7 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *         sulu_article?: SuluArticleConfig,
  *         sulu_snippet?: SuluSnippetConfig,
  *         sulu_page?: SuluPageConfig,
+ *         sulu_webspace?: SuluWebspaceConfig,
  *         sulu_search?: SuluSearchConfig,
  *         sulu_custom_url?: SuluCustomUrlConfig,
  *         cmsig_seal?: CmsigSealConfig,
@@ -2936,6 +2949,7 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *         sulu_article?: SuluArticleConfig,
  *         sulu_snippet?: SuluSnippetConfig,
  *         sulu_page?: SuluPageConfig,
+ *         sulu_webspace?: SuluWebspaceConfig,
  *         sulu_search?: SuluSearchConfig,
  *         sulu_custom_url?: SuluCustomUrlConfig,
  *         cmsig_seal?: CmsigSealConfig,
@@ -2982,6 +2996,7 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *         sulu_article?: SuluArticleConfig,
  *         sulu_snippet?: SuluSnippetConfig,
  *         sulu_page?: SuluPageConfig,
+ *         sulu_webspace?: SuluWebspaceConfig,
  *         sulu_search?: SuluSearchConfig,
  *         sulu_custom_url?: SuluCustomUrlConfig,
  *         cmsig_seal?: CmsigSealConfig,
@@ -3025,6 +3040,7 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *         sulu_article?: SuluArticleConfig,
  *         sulu_snippet?: SuluSnippetConfig,
  *         sulu_page?: SuluPageConfig,
+ *         sulu_webspace?: SuluWebspaceConfig,
  *         sulu_search?: SuluSearchConfig,
  *         sulu_custom_url?: SuluCustomUrlConfig,
  *         cmsig_seal?: CmsigSealConfig,
