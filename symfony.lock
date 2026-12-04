@@ -13,7 +13,7 @@
         ]
     },
     "doctrine/deprecations": {
-        "version": "1.1",
+        "version": "1.2",
         "recipe": {
             "repo": "github.com/symfony/recipes",
             "branch": "main",
@@ -61,7 +61,7 @@
         ]
     },
     "friendsofsymfony/http-cache-bundle": {
-        "version": "3.3.0"
+        "version": "3.4.1"
     },
     "friendsofsymfony/jsrouting-bundle": {
         "version": "3.6",
@@ -100,7 +100,7 @@
         ]
     },
     "league/flysystem-bundle": {
-        "version": "3.6",
+        "version": "3.7",
         "recipe": {
             "repo": "github.com/symfony/recipes",
             "branch": "main",
@@ -113,10 +113,10 @@
         ]
     },
     "massive/build-bundle": {
-        "version": "0.6.0"
+        "version": "1.0.0"
     },
     "php-cs-fixer/shim": {
-        "version": "3.94",
+        "version": "3.95",
         "recipe": {
             "repo": "github.com/symfony/recipes",
             "branch": "main",
@@ -128,7 +128,7 @@
         ]
     },
     "php-http/discovery": {
-        "version": "1.20",
+        "version": "1.21",
         "recipe": {
             "repo": "github.com/symfony/recipes",
             "branch": "main",
@@ -140,7 +140,7 @@
         ]
     },
     "phpstan/phpstan": {
-        "version": "2.1",
+        "version": "2.4",
         "recipe": {
             "repo": "github.com/symfony/recipes-contrib",
             "branch": "main",
@@ -152,7 +152,7 @@
         ]
     },
     "phpunit/phpunit": {
-        "version": "13.4",
+        "version": "13.5",
         "recipe": {
             "repo": "github.com/symfony/recipes",
             "branch": "main",
@@ -161,13 +161,13 @@
         },
         "files": [
             ".env.test",
-            "bin/phpunit",
             "phpunit.dist.xml",
-            "tests/bootstrap.php"
+            "tests/bootstrap.php",
+            "bin/phpunit"
         ]
     },
     "scheb/2fa-bundle": {
-        "version": "7.13",
+        "version": "8.9",
         "recipe": {
             "repo": "github.com/symfony/recipes",
             "branch": "main",
@@ -192,10 +192,10 @@
         ]
     },
     "symfony-cmf/routing-bundle": {
-        "version": "3.1.2"
+        "version": "3.2.0"
     },
     "symfony/console": {
-        "version": "7.4",
+        "version": "8.2",
         "recipe": {
             "repo": "github.com/symfony/recipes",
             "branch": "main",
@@ -219,7 +219,7 @@
         ]
     },
     "symfony/flex": {
-        "version": "2.10",
+        "version": "2.12",
         "recipe": {
             "repo": "github.com/symfony/recipes",
             "branch": "main",
@@ -240,9 +240,6 @@
             "ref": "6dad798dd0f9536371957911281436501bdc0d8f"
         },
         "files": [
-            ".editorconfig",
-            ".symfony.local.yaml",
-            "AGENTS.md",
             "config/packages/cache.yaml",
             "config/packages/framework.yaml",
             "config/preload.php",
@@ -250,7 +247,10 @@
             "config/services.yaml",
             "public/index.php",
             "src/Controller/.gitignore",
-            "src/Kernel.php"
+            "src/Kernel.php",
+            ".editorconfig",
+            ".symfony.local.yaml",
+            "AGENTS.md"
         ]
     },
     "symfony/lock": {
@@ -308,8 +308,7 @@
             "branch": "main",
             "version": "8.2",
             "ref": "46c0212530169ce92351ce7d58336db04f77c2a6"
-        },
-        "files": []
+        }
     },
     "symfony/routing": {
         "version": "8.2",
@@ -376,7 +375,7 @@
         ]
     },
     "symfony/uid": {
-        "version": "7.4",
+        "version": "8.2",
         "recipe": {
             "repo": "github.com/symfony/recipes",
             "branch": "main",
@@ -416,8 +415,7 @@
             "branch": "main",
             "version": "8.2",
             "ref": "46c0212530169ce92351ce7d58336db04f77c2a6"
-        },
-        "files": []
+        }
     },
     "vincentlanglet/twig-cs-fixer": {
         "version": "4.2",
