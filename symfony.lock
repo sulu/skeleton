@@ -410,16 +410,14 @@
         ]
     },
     "symfony/workflow": {
-        "version": "7.4",
+        "version": "8.2",
         "recipe": {
             "repo": "github.com/symfony/recipes",
             "branch": "main",
-            "version": "3.3",
-            "ref": "3b2f8ca32a07fcb00f899649053943fa3d8bbfb6"
+            "version": "8.2",
+            "ref": "46c0212530169ce92351ce7d58336db04f77c2a6"
         },
-        "files": [
-            "config/packages/workflow.yaml"
-        ]
+        "files": []
     },
     "vincentlanglet/twig-cs-fixer": {
         "version": "4.2",
