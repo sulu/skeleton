@@ -93,7 +93,7 @@ Symfony:
 - When something fails, read `var/log/admin/dev.log` or `var/log/website/dev.log`
   and the web profiler
   (`/_profiler`) before changing code.
-- Schema changes go through migrations in `migrations/`, never
+- Schema changes go through migrations in `src/Migrations/`, never
   `doctrine:schema:update` or hand-written SQL.
 - Admin translations are XLIFF files in `translations/`. Add a key for every
   locale you use.
