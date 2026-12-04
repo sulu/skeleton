@@ -1,3 +1,4 @@
+# yaml-language-server: $schema=../schema.json
 security:
     access_decision_manager:
         strategy: unanimous
@@ -21,6 +22,7 @@ security:
             pattern: ^/admin(\/|$)
             lazy: true
             provider: sulu
+            user_checker_on_refresh: true
             entry_point: sulu_security.authentication_entry_point
             json_login:
                 check_path: sulu_admin.login_check

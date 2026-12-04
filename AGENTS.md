@@ -82,6 +82,8 @@ Symfony:
   Security voters for access control, Twig `path()`/`url()` instead of hardcoded
   URLs.
 - Use constructor property promotion, and `readonly` for DTOs and value objects.
+- Since Symfony 8.2, each component is configured at its own root key
+  (`messenger:`, `cache:`, `mailer:`), not under `framework:`.
 - Don't change the `SuluKernel` setup in `src/Kernel.php` unless the task needs it.
 
 ## Everyday workflow
@@ -93,7 +95,7 @@ Symfony:
 - When something fails, read `var/log/admin/dev.log` or `var/log/website/dev.log`
   and the web profiler
   (`/_profiler`) before changing code.
-- Schema changes go through migrations in `migrations/`, never
+- Schema changes go through migrations in `src/Migrations/`, never
   `doctrine:schema:update` or hand-written SQL.
 - Admin translations are XLIFF files in `translations/`. Add a key for every
   locale you use.

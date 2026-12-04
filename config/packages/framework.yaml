@@ -1,12 +1,13 @@
+# yaml-language-server: $schema=../schema.json
 # see https://symfony.com/doc/current/reference/configuration/framework.html
 framework:
     secret: '%env(APP_SECRET)%'
     http_method_override: true # enabled also in the index.php
 
-    # Enables session support. Note that the session will ONLY be started if you read or write from it.
-    # Remove or comment this section to explicitly disable session support.
+    # Note that the session will be started ONLY if you read or write from it.
     session:
         name: SULUSESSID # This avoids conflicts with other applications running on the same domain
+        isolate_attributes: true
 
     #esi: true
     #fragments: true
@@ -14,8 +15,6 @@ framework:
 when@test:
     framework:
         test: true
-        session:
-            storage_factory_id: session.storage.factory.mock_file
 
 when@stage:
     framework:
