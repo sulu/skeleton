@@ -57,5 +57,10 @@
     </footer>
 
     {% block javascripts %}{% endblock %}
+
+    {# "Edit in admin" button, loaded only for users logged in to the admin; can also go into your own JS build, if the bundler leaves the import() url untouched #}
+    <script>
+        if (/(^|;\s*)sulu_admin_logged_in=/.test(document.cookie)) import('/admin/website-edit-button');
+    </script>
 </body>
 </html>
