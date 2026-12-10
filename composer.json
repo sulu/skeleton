@@ -39,7 +39,7 @@
         "scheb/2fa-email": "^8.9",
         "scheb/2fa-trusted-device": "^8.9",
         "stof/doctrine-extensions-bundle": "^1.15",
-        "sulu/sulu": "~3.1.0@dev",
+        "sulu/sulu": "3.1.0-RC1",
         "symfony/config": "^8.2",
         "symfony/dotenv": "^8.2",
         "symfony/flex": "^2.12",
