@@ -2045,6 +2045,7 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *     checker?: bool|array{
  *         enabled?: bool|Param, // Resolved at compile time // Default: false
  *     },
+ *     trusted_host_required_routes?: list<scalar|Param|null>,
  *     password_policy?: bool|array{
  *         enabled?: bool|Param, // Resolved at compile time // Default: false
  *         pattern?: scalar|Param|null, // Default: ".{8,}"
