@@ -140,7 +140,7 @@
         ]
     },
     "phpstan/phpstan": {
-        "version": "2.3",
+        "version": "2.4",
         "recipe": {
             "repo": "github.com/symfony/recipes-contrib",
             "branch": "main",
@@ -152,7 +152,7 @@
         ]
     },
     "phpunit/phpunit": {
-        "version": "13.4",
+        "version": "13.5",
         "recipe": {
             "repo": "github.com/symfony/recipes",
             "branch": "main",
@@ -167,7 +167,7 @@
         ]
     },
     "scheb/2fa-bundle": {
-        "version": "7.16",
+        "version": "7.17",
         "recipe": {
             "repo": "github.com/symfony/recipes",
             "branch": "main",
