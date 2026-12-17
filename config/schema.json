@@ -20555,6 +20555,23 @@
                             "enabled": false
                         }
                     },
+                    "trusted_host_required_routes": {
+                        "anyOf": [
+                            {
+                                "$ref": "#/$defs/types/array_null_or_true",
+                                "items": {
+                                    "$ref": "#/$defs/types/scalar"
+                                }
+                            },
+                            {
+                                "$ref": "#/$defs/types/object_null_or_true",
+                                "additionalProperties": {
+                                    "$ref": "#/$defs/types/scalar"
+                                }
+                            }
+                        ],
+                        "description": "Route names blocked without \"framework.trusted_hosts\" configured. \"sulu_security.reset_password.email\" is always included."
+                    },
                     "password_policy": {
                         "anyOf": [
                             {
